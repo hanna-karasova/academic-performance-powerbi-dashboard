@@ -11,7 +11,7 @@ An end-to-end **Power BI** business intelligence solution analyzing student acad
 ## 📑 Table of Contents
 - [Key Metrics & Dataset Overview](#-key-metrics--dataset-overview)
 - [Data Modeling & Star Schema](#-data-modeling--star-schema)
-- [Report Architecture](#-report-architecture)
+- [Report Architecture](#%EF%B8%8F-report-architecture)
 - [Custom Report Page Tooltips](#-custom-report-page-tooltips)
 - [Key DAX Measures](#-key-dax-measures)
 - [Limitations & Next Steps](#-limitations--next-steps)
