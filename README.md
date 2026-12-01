@@ -12,6 +12,18 @@ An end-to-end **Power BI** business intelligence solution analyzing student acad
 
 ---
 
+## 🧩 Data Modeling & Star Schema
+
+The report is built on a **Star Schema** data model in Power BI:
+
+* **Fact Table:** `grades` (`grade_id`, `grade_value`, `grade_type`, `grade_date`, linked to `student_id`, `subject_id`, `teacher_id`, `period_id`).
+* **Dimension Tables:** `students`, `classes`, `subjects`, `teachers`, `periods`, and a dedicated `Calendar` table for time intelligence.
+* **Measures Table:** Centralized `_Measures` table grouping all KPI, variance, risk, and time-intelligence calculations (`Average Grade`, `Median Grade`, `Grades Share %`, `Diff vs Overall AVG`, `Neg Grades Prop`, `YTD_Manual`, `YTD_QuickMeasure`, `MoM_AG%`, `MoM_QuickMeasure`).
+
+![Data Model](07_data_model.png)
+
+---
+
 ## 🗂️ Report Architecture (4 Core Pages + 2 Custom Report Page Tooltips)
 
 ### 1. Academic Performance Overview (Executive Summary)
